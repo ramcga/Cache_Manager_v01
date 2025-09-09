@@ -1,0 +1,151 @@
+HOUDINI CACHE MANAGER - USER GUIDE
+=====================================
+
+OVERVIEW
+--------
+The Houdini Cache Manager is a specialized tool designed for managing Houdini cache files and frame sequences used in 3D animation and VFX workflows. It provides both file browsing capabilities and advanced cache management operations.
+
+MAIN FEATURES
+-------------
+
+1. FILE BROWSING & LISTING
+   • Browse any directory on your system
+   • View detailed file information (name, size, modification date, creation date)
+   • Sort files by name (alphabetical), date (newest first), or size (largest first)
+   • Filter files by extension (e.g., .exr, .jpg, .bgeo)
+   • Show or hide hidden files (files starting with a dot)
+   • Include files from all subdirectories (recursive listing)
+
+2. FRAME SEQUENCE DETECTION
+   • Automatically detects animation frame sequences
+   • Identifies files with 4-digit numbers (e.g., render_0001.exr, render_0002.exr)
+   • Displays frame range information in the status bar
+   • Shows total number of frames detected
+
+3. FOLDER OPERATIONS
+   • Copy or move entire folders with complete directory structure
+   • Preserve all subdirectories and file organization
+   • Choose destination directory for operations
+   • Real-time progress tracking with file-by-file updates
+   • Automatic conflict resolution (adds numbered suffixes if target exists)
+
+4. FRAME RANGE OPERATIONS
+   • Copy or move only specific frame ranges from sequences
+   • Select start and end frames from detected sequences
+   • Create new folders with frame range in the name
+   • Maintain directory structure for selected frames
+   • Progress tracking for frame operations
+
+USER INTERFACE GUIDE
+-------------------
+
+DIRECTORY SECTION:
+• Directory Entry: Shows current directory path
+• Browse Button: Open directory selection dialog
+• Operations Menu: Choose between "Copy" or "Move" operations
+• Folder Button: Perform folder-level operations
+• Frames Button: Perform frame range operations
+
+OPTIONS SECTION:
+• Sort By: Choose sorting method (name, date, size)
+• Show Hidden Files: Toggle display of hidden files
+• Include Subfolders: Toggle recursive directory scanning
+• Filter Extension: Enter file extension to filter results
+• Refresh Button: Update file list with current settings
+
+FILE LIST:
+• Displays all files with detailed information
+• Click column headers to sort by that field
+• Scrollable list with horizontal and vertical scrollbars
+
+STATUS BAR:
+• Shows total file count
+• Displays current directory path
+• Shows detected frame range (if applicable)
+
+HOW TO USE
+----------
+
+BASIC FILE BROWSING:
+1. Click "Browse" to select a directory
+2. Use sorting options to organize files
+3. Apply filters to narrow down results
+4. Click "Refresh" to update the list
+
+COPYING/MOVING ENTIRE FOLDERS:
+1. Navigate to the folder you want to copy/move
+2. Select "Copy" or "Move" from the operations menu
+3. Click "Folder" button
+4. Choose destination directory in the dialog
+5. Confirm the operation
+6. Monitor progress in the progress dialog
+
+COPYING/MOVING FRAME RANGES:
+1. Navigate to a directory containing frame sequences
+2. Ensure frame sequences are detected (check status bar)
+3. Select "Copy" or "Move" from the operations menu
+4. Click "Frames" button
+5. Select start and end frames in the dialog
+6. Choose operation type (copy or move)
+7. Confirm the operation
+8. Monitor progress in the progress dialog
+
+TOOLTIPS
+--------
+Hover over any button or control to see helpful tooltips explaining their function.
+
+OPERATION TYPES
+---------------
+
+COPY OPERATIONS:
+• Creates duplicates of files/folders
+• Original files remain in source location
+• Use for backups or creating working copies
+• Creates folders with "_copy" suffix
+
+MOVE OPERATIONS:
+• Relocates files/folders to new location
+• Removes files from source location
+• Use for organizing or transferring files
+• Creates folders with "_moved" suffix
+• Removes empty directories after moving
+
+FRAME SEQUENCE NAMING
+--------------------
+• Original: my_cache_0001.exr, my_cache_0002.exr, etc.
+• Copy: my_cache_copy
+• Move: my_cache_moved
+• Frame Range Copy: my_cache_frames_0001_0100
+• Frame Range Move: my_cache_frames_0001_0100_moved
+
+CONFLICT RESOLUTION
+------------------
+If a target folder already exists, the tool automatically adds numbered suffixes:
+• my_cache_copy_1
+• my_cache_copy_2
+• etc.
+
+TIPS FOR VFX WORKFLOWS
+---------------------
+• Use recursive listing to see all files in complex directory structures
+• Filter by extension (.exr, .bgeo, .abc) to focus on specific file types
+• Use frame range operations to work with specific animation segments
+• Create backups before major operations using copy mode
+• Use move operations to organize cache files across different drives
+
+TROUBLESHOOTING
+--------------
+• If frame sequences aren't detected, ensure files have 4-digit numbers in their names
+• Large operations may take time - use the progress dialog to monitor status
+• Ensure you have sufficient disk space for copy operations
+• Check file permissions if operations fail
+
+SUPPORTED FILE TYPES
+-------------------
+The tool works with any file type, but is optimized for:
+• Image sequences (.exr, .jpg, .png, .tiff)
+• Geometry caches (.bgeo, .bgeo.sc, .abc)
+• Any files with frame numbers in their names
+
+For technical support or feature requests, please refer to the project documentation.
+
